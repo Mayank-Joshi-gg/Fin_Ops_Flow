@@ -1,0 +1,1001 @@
+Date,Cost,ServiceName,ResourceId
+2026-11-24,383.52828600547036,Storage,azure-resource-0
+2026-11-27,29.07962817695615,SQL Database,azure-resource-1
+2026-11-08,420.18861763701955,Storage,azure-resource-2
+2026-11-29,313.56783801778863,Virtual Machines,azure-resource-3
+2026-11-04,286.06372184919366,Virtual Machines,azure-resource-4
+2026-11-02,316.0608835761205,Virtual Machines,azure-resource-5
+2026-11-29,433.5722909654984,Virtual Machines,azure-resource-6
+2026-11-24,297.5988882138645,Storage,azure-resource-7
+2026-11-24,294.66568614520787,Storage,azure-resource-8
+2026-11-10,495.43278696222524,SQL Database,azure-resource-9
+2026-11-04,380.7977818635983,Storage,azure-resource-10
+2026-11-03,226.72396467105628,Storage,azure-resource-11
+2026-11-02,356.6245300161346,Storage,azure-resource-12
+2026-11-25,200.72293112897637,SQL Database,azure-resource-13
+2026-11-17,122.14897661691451,Virtual Machines,azure-resource-14
+2026-11-23,302.45741967500214,Storage,azure-resource-15
+2026-11-21,464.80922807583624,SQL Database,azure-resource-16
+2026-11-24,465.27836480757674,SQL Database,azure-resource-17
+2026-11-20,177.53358627169027,SQL Database,azure-resource-18
+2026-11-23,268.56195844863055,Virtual Machines,azure-resource-19
+2026-11-13,113.701590299232,Storage,azure-resource-20
+2026-11-05,497.8592436544529,SQL Database,azure-resource-21
+2026-11-30,490.7477748552885,Virtual Machines,azure-resource-22
+2026-11-21,328.2593755566492,SQL Database,azure-resource-23
+2026-11-30,404.162889241962,SQL Database,azure-resource-24
+2026-11-09,360.399079029013,SQL Database,azure-resource-25
+2026-11-25,300.6475273293394,SQL Database,azure-resource-26
+2026-11-29,36.140518524559866,SQL Database,azure-resource-27
+2026-11-25,232.83452785080394,Virtual Machines,azure-resource-28
+2026-11-28,340.64528806203117,Storage,azure-resource-29
+2026-11-22,341.99049080300546,Storage,azure-resource-30
+2026-11-06,192.83008302696797,Storage,azure-resource-31
+2026-11-05,471.429073462435,Storage,azure-resource-32
+2026-11-25,92.0049457960227,Virtual Machines,azure-resource-33
+2026-11-10,255.1761286456247,Virtual Machines,azure-resource-34
+2026-11-08,348.5331485099032,Virtual Machines,azure-resource-35
+2026-11-07,351.5965448869865,SQL Database,azure-resource-36
+2026-11-07,327.8330888167196,SQL Database,azure-resource-37
+2026-11-06,144.8912245914115,SQL Database,azure-resource-38
+2026-11-21,86.54121865644477,Storage,azure-resource-39
+2026-11-29,321.6107601450883,SQL Database,azure-resource-40
+2026-11-20,303.6580369083245,Storage,azure-resource-41
+2026-11-03,97.88444504172807,SQL Database,azure-resource-42
+2026-11-19,355.518181329576,Storage,azure-resource-43
+2026-11-22,233.03427594949164,SQL Database,azure-resource-44
+2026-11-15,337.20268988554494,SQL Database,azure-resource-45
+2026-11-04,420.30986908737384,Virtual Machines,azure-resource-46
+2026-11-28,93.16693000269235,SQL Database,azure-resource-47
+2026-11-12,19.380985318449973,SQL Database,azure-resource-48
+2026-11-06,391.76026733393553,Virtual Machines,azure-resource-49
+2026-11-19,308.7517383247818,Storage,azure-resource-50
+2026-11-04,352.82338911483964,Virtual Machines,azure-resource-51
+2026-11-15,420.69593774443484,Virtual Machines,azure-resource-52
+2026-11-09,403.37735806400525,Storage,azure-resource-53
+2026-11-05,480.85087199512407,SQL Database,azure-resource-54
+2026-11-13,272.6081886375379,Storage,azure-resource-55
+2026-11-23,249.36286000335363,SQL Database,azure-resource-56
+2026-11-26,206.92472794645772,SQL Database,azure-resource-57
+2026-11-18,85.30861099366022,Storage,azure-resource-58
+2026-11-30,290.577544112191,Virtual Machines,azure-resource-59
+2026-11-30,145.7361369197296,Storage,azure-resource-60
+2026-11-05,461.440680984358,SQL Database,azure-resource-61
+2026-11-25,295.7634940957778,Storage,azure-resource-62
+2026-11-16,300.491688448974,Storage,azure-resource-63
+2026-11-27,183.91308382973492,SQL Database,azure-resource-64
+2026-11-19,35.47478246907667,Virtual Machines,azure-resource-65
+2026-11-14,25.554445032764423,Storage,azure-resource-66
+2026-11-25,217.43422063506677,SQL Database,azure-resource-67
+2026-11-30,51.43703526764655,SQL Database,azure-resource-68
+2026-11-16,307.35500821466815,Storage,azure-resource-69
+2026-11-27,441.67677276343215,Virtual Machines,azure-resource-70
+2026-11-15,442.62826009417387,Storage,azure-resource-71
+2026-11-22,332.93225096479387,Virtual Machines,azure-resource-72
+2026-11-04,113.50359742173619,Virtual Machines,azure-resource-73
+2026-11-07,432.8684473658473,Virtual Machines,azure-resource-74
+2026-11-16,444.185783303472,Virtual Machines,azure-resource-75
+2026-11-24,106.36025662694976,Storage,azure-resource-76
+2026-11-22,371.33878202763185,SQL Database,azure-resource-77
+2026-11-21,150.39457897429025,SQL Database,azure-resource-78
+2026-11-22,403.29375305293553,SQL Database,azure-resource-79
+2026-11-21,498.64657095276533,SQL Database,azure-resource-80
+2026-11-08,24.71274261140248,SQL Database,azure-resource-81
+2026-11-17,449.70927423755666,SQL Database,azure-resource-82
+2026-11-16,315.08896146334246,Storage,azure-resource-83
+2026-11-27,486.9574833907624,Virtual Machines,azure-resource-84
+2026-11-23,237.85466358794952,SQL Database,azure-resource-85
+2026-11-10,425.22008597997313,Storage,azure-resource-86
+2026-11-10,40.57309361315585,SQL Database,azure-resource-87
+2026-11-27,174.2867345383649,SQL Database,azure-resource-88
+2026-11-02,42.838103498092885,Virtual Machines,azure-resource-89
+2026-11-30,487.9181354047446,Virtual Machines,azure-resource-90
+2026-11-09,410.31721456319997,Virtual Machines,azure-resource-91
+2026-11-17,427.7482364105255,SQL Database,azure-resource-92
+2026-11-11,469.60296340260817,SQL Database,azure-resource-93
+2026-11-10,51.70070819869483,SQL Database,azure-resource-94
+2026-11-22,198.94282033153334,Virtual Machines,azure-resource-95
+2026-11-25,44.80709563156104,Storage,azure-resource-96
+2026-11-17,113.28861975951402,SQL Database,azure-resource-97
+2026-11-04,122.38923074845945,SQL Database,azure-resource-98
+2026-11-16,239.86253341331354,SQL Database,azure-resource-99
+2026-11-20,141.59546205228486,Storage,azure-resource-100
+2026-11-15,59.479272340702934,SQL Database,azure-resource-101
+2026-11-25,92.07063365611278,Storage,azure-resource-102
+2026-11-27,82.16502614052456,SQL Database,azure-resource-103
+2026-11-21,486.8076309770262,Storage,azure-resource-104
+2026-11-05,382.05332839005206,SQL Database,azure-resource-105
+2026-11-06,484.20311798208536,Virtual Machines,azure-resource-106
+2026-11-17,225.47283838887518,Virtual Machines,azure-resource-107
+2026-11-01,146.40055601470172,Virtual Machines,azure-resource-108
+2026-11-25,401.1636666325015,Virtual Machines,azure-resource-109
+2026-11-19,169.86441984016193,SQL Database,azure-resource-110
+2026-11-04,156.69785311562066,Virtual Machines,azure-resource-111
+2026-11-17,123.92793618183728,Storage,azure-resource-112
+2026-11-09,73.54269932987532,Virtual Machines,azure-resource-113
+2026-11-24,135.66689989821532,Virtual Machines,azure-resource-114
+2026-11-02,184.10667675220498,Virtual Machines,azure-resource-115
+2026-11-08,340.2571619914079,SQL Database,azure-resource-116
+2026-11-15,40.65677268753127,Virtual Machines,azure-resource-117
+2026-11-07,113.14840043601805,Storage,azure-resource-118
+2026-11-27,406.4215837429214,Virtual Machines,azure-resource-119
+2026-11-06,81.99174255604767,Virtual Machines,azure-resource-120
+2026-11-01,177.89612179603554,Virtual Machines,azure-resource-121
+2026-11-15,433.68287171048866,Storage,azure-resource-122
+2026-11-23,85.9134024602869,Virtual Machines,azure-resource-123
+2026-11-26,50.54104945291305,Storage,azure-resource-124
+2026-11-07,247.42361758920532,Storage,azure-resource-125
+2026-11-29,158.18556052648285,Virtual Machines,azure-resource-126
+2026-11-30,286.07009859708853,Storage,azure-resource-127
+2026-11-25,403.8643963369028,SQL Database,azure-resource-128
+2026-11-17,77.20275919484415,Virtual Machines,azure-resource-129
+2026-11-02,294.54255143159963,Virtual Machines,azure-resource-130
+2026-11-27,257.6992925910333,Storage,azure-resource-131
+2026-11-09,80.59860514646779,Storage,azure-resource-132
+2026-11-29,315.7592579092014,Virtual Machines,azure-resource-133
+2026-11-09,144.0838047517781,SQL Database,azure-resource-134
+2026-11-13,249.03881608656613,Storage,azure-resource-135
+2026-11-06,50.31343889576032,Storage,azure-resource-136
+2026-11-06,235.1961880346753,SQL Database,azure-resource-137
+2026-11-20,160.16709934098196,SQL Database,azure-resource-138
+2026-11-20,412.96679348082364,Virtual Machines,azure-resource-139
+2026-11-21,37.919576228710454,SQL Database,azure-resource-140
+2026-11-03,215.11756470998168,Virtual Machines,azure-resource-141
+2026-11-17,234.63139782440462,SQL Database,azure-resource-142
+2026-11-17,365.2529773865682,Storage,azure-resource-143
+2026-11-12,291.4009117942034,Virtual Machines,azure-resource-144
+2026-11-16,336.93404522514874,Virtual Machines,azure-resource-145
+2026-11-15,390.7541499693605,Virtual Machines,azure-resource-146
+2026-11-13,432.4794570925125,SQL Database,azure-resource-147
+2026-11-23,163.79899339401055,Storage,azure-resource-148
+2026-11-01,273.6311256283125,Virtual Machines,azure-resource-149
+2026-11-17,421.65295843520795,Virtual Machines,azure-resource-150
+2026-11-03,494.83105417287766,Virtual Machines,azure-resource-151
+2026-11-26,445.8644624114439,Virtual Machines,azure-resource-152
+2026-11-15,192.01895868594463,Storage,azure-resource-153
+2026-11-04,105.6315934371387,SQL Database,azure-resource-154
+2026-11-04,249.80234332922848,Storage,azure-resource-155
+2026-11-18,373.4043113996607,Virtual Machines,azure-resource-156
+2026-11-17,251.35884466911583,Storage,azure-resource-157
+2026-11-19,246.75862302369757,Virtual Machines,azure-resource-158
+2026-11-11,420.7329063300823,SQL Database,azure-resource-159
+2026-11-20,187.08785174292132,SQL Database,azure-resource-160
+2026-11-03,431.29939065770634,SQL Database,azure-resource-161
+2026-11-08,209.33435246634454,Virtual Machines,azure-resource-162
+2026-11-14,170.83422178238632,Storage,azure-resource-163
+2026-11-26,232.45505648785252,SQL Database,azure-resource-164
+2026-11-01,383.5990097506855,Virtual Machines,azure-resource-165
+2026-11-14,71.74099365335721,Virtual Machines,azure-resource-166
+2026-11-02,106.24541577728851,Storage,azure-resource-167
+2026-11-29,476.2079645749151,SQL Database,azure-resource-168
+2026-11-23,95.99089741686511,Virtual Machines,azure-resource-169
+2026-11-04,288.18638578621676,Storage,azure-resource-170
+2026-11-24,293.86408866434954,SQL Database,azure-resource-171
+2026-11-27,249.91598640461996,Storage,azure-resource-172
+2026-11-29,325.9251718026411,Storage,azure-resource-173
+2026-11-19,122.61509564083303,Virtual Machines,azure-resource-174
+2026-11-06,280.8045112106066,Virtual Machines,azure-resource-175
+2026-11-25,192.3648950709796,Virtual Machines,azure-resource-176
+2026-11-01,334.21695721830264,Storage,azure-resource-177
+2026-11-17,79.19953625284323,Virtual Machines,azure-resource-178
+2026-11-08,289.72993425134337,Storage,azure-resource-179
+2026-11-19,100.78247413782861,Storage,azure-resource-180
+2026-11-21,146.53510092636785,Virtual Machines,azure-resource-181
+2026-11-01,117.16780215855579,SQL Database,azure-resource-182
+2026-11-05,99.59051213572039,SQL Database,azure-resource-183
+2026-11-27,414.59836626472685,SQL Database,azure-resource-184
+2026-11-16,149.99670815383627,Storage,azure-resource-185
+2026-11-06,464.29065311358016,Storage,azure-resource-186
+2026-11-08,485.2639974191435,Storage,azure-resource-187
+2026-11-13,289.9176302691777,Virtual Machines,azure-resource-188
+2026-11-16,80.07055010620593,Storage,azure-resource-189
+2026-11-30,193.52863925599482,Virtual Machines,azure-resource-190
+2026-11-03,400.8888090406249,Virtual Machines,azure-resource-191
+2026-11-19,190.02145706156452,SQL Database,azure-resource-192
+2026-11-12,52.638436968366484,SQL Database,azure-resource-193
+2026-11-16,282.8246063548121,SQL Database,azure-resource-194
+2026-11-27,424.10921723305705,Virtual Machines,azure-resource-195
+2026-11-11,400.0039297003162,Virtual Machines,azure-resource-196
+2026-11-10,95.81033866387308,Virtual Machines,azure-resource-197
+2026-11-25,339.6546610621087,Storage,azure-resource-198
+2026-11-20,118.04708908346709,Virtual Machines,azure-resource-199
+2026-11-04,116.92169193056439,SQL Database,azure-resource-200
+2026-11-12,438.29516891954074,SQL Database,azure-resource-201
+2026-11-23,132.33778684271277,Virtual Machines,azure-resource-202
+2026-11-02,138.99119979382547,Virtual Machines,azure-resource-203
+2026-11-24,10.320161473036782,SQL Database,azure-resource-204
+2026-11-22,436.62782672150365,Virtual Machines,azure-resource-205
+2026-11-19,398.37145847247604,SQL Database,azure-resource-206
+2026-11-25,317.3911781944322,Storage,azure-resource-207
+2026-11-05,377.6302243300327,SQL Database,azure-resource-208
+2026-11-08,84.50379803800098,Storage,azure-resource-209
+2026-11-07,234.57856134791197,Virtual Machines,azure-resource-210
+2026-11-14,182.09749980090263,Virtual Machines,azure-resource-211
+2026-11-24,55.95049786593808,Storage,azure-resource-212
+2026-11-23,248.2039377553128,Virtual Machines,azure-resource-213
+2026-11-03,461.16242866789133,Storage,azure-resource-214
+2026-11-18,29.628968334840295,Virtual Machines,azure-resource-215
+2026-11-16,152.81584761195901,SQL Database,azure-resource-216
+2026-11-23,111.69505874079469,Virtual Machines,azure-resource-217
+2026-11-19,126.6918602961912,SQL Database,azure-resource-218
+2026-11-19,455.1329304208939,SQL Database,azure-resource-219
+2026-11-18,239.35383657480216,Storage,azure-resource-220
+2026-11-20,238.48671234051122,Virtual Machines,azure-resource-221
+2026-11-16,382.68206480308834,Storage,azure-resource-222
+2026-11-08,85.70117996241365,Virtual Machines,azure-resource-223
+2026-11-28,248.76002350902488,SQL Database,azure-resource-224
+2026-11-01,220.69275491931927,SQL Database,azure-resource-225
+2026-11-17,302.4862383678615,Virtual Machines,azure-resource-226
+2026-11-12,499.7832745927149,Virtual Machines,azure-resource-227
+2026-11-30,387.0299581002031,Storage,azure-resource-228
+2026-11-21,204.9541944785393,Virtual Machines,azure-resource-229
+2026-11-11,415.500995614283,Virtual Machines,azure-resource-230
+2026-11-05,93.64709802311529,Virtual Machines,azure-resource-231
+2026-11-27,24.927206291390462,Storage,azure-resource-232
+2026-11-12,110.1797025074938,Virtual Machines,azure-resource-233
+2026-11-17,176.80166249598724,SQL Database,azure-resource-234
+2026-11-06,260.18457115518436,Storage,azure-resource-235
+2026-11-01,311.4132788651879,Storage,azure-resource-236
+2026-11-05,456.1968014350667,SQL Database,azure-resource-237
+2026-11-25,259.8284646797242,SQL Database,azure-resource-238
+2026-11-28,255.6250658666074,SQL Database,azure-resource-239
+2026-11-14,34.61907481326125,Virtual Machines,azure-resource-240
+2026-11-05,27.106660801549666,SQL Database,azure-resource-241
+2026-11-22,280.0683813390223,Virtual Machines,azure-resource-242
+2026-11-24,224.7075204916888,Storage,azure-resource-243
+2026-11-27,421.19839354034633,Storage,azure-resource-244
+2026-11-01,88.73299650880413,SQL Database,azure-resource-245
+2026-11-30,22.236114437354303,Virtual Machines,azure-resource-246
+2026-11-18,230.02899628576168,SQL Database,azure-resource-247
+2026-11-16,126.36449280860617,SQL Database,azure-resource-248
+2026-11-09,34.31104293603035,Virtual Machines,azure-resource-249
+2026-11-19,365.0531605553382,SQL Database,azure-resource-250
+2026-11-22,64.68056997905126,Storage,azure-resource-251
+2026-11-05,308.07655500380815,SQL Database,azure-resource-252
+2026-11-27,147.7143775817757,Virtual Machines,azure-resource-253
+2026-11-02,95.0130646739608,Virtual Machines,azure-resource-254
+2026-11-30,196.07824623046557,Storage,azure-resource-255
+2026-11-15,402.7084303492473,Virtual Machines,azure-resource-256
+2026-11-07,202.12585268324062,Virtual Machines,azure-resource-257
+2026-11-04,377.8771281134173,Storage,azure-resource-258
+2026-11-01,71.48828543158385,SQL Database,azure-resource-259
+2026-11-13,388.65799563588877,Storage,azure-resource-260
+2026-11-20,126.09732920425783,SQL Database,azure-resource-261
+2026-11-22,341.92263364554765,Storage,azure-resource-262
+2026-11-07,287.2329618720882,SQL Database,azure-resource-263
+2026-11-15,465.28091143372677,Storage,azure-resource-264
+2026-11-23,199.78803380790387,SQL Database,azure-resource-265
+2026-11-14,42.42094252887582,Storage,azure-resource-266
+2026-11-23,19.386187920113922,SQL Database,azure-resource-267
+2026-11-19,415.160694876649,Storage,azure-resource-268
+2026-11-22,267.12046245410176,Virtual Machines,azure-resource-269
+2026-11-29,389.8695853991251,SQL Database,azure-resource-270
+2026-11-24,124.86854400564219,Storage,azure-resource-271
+2026-11-20,179.09103530148454,SQL Database,azure-resource-272
+2026-11-29,24.75089738354628,SQL Database,azure-resource-273
+2026-11-24,481.131239041315,Storage,azure-resource-274
+2026-11-18,337.2552742833986,SQL Database,azure-resource-275
+2026-11-10,467.27049300206005,Storage,azure-resource-276
+2026-11-09,140.09323964024543,Virtual Machines,azure-resource-277
+2026-11-25,309.6171695005738,SQL Database,azure-resource-278
+2026-11-08,342.4649844633925,Virtual Machines,azure-resource-279
+2026-11-26,165.59935312621835,SQL Database,azure-resource-280
+2026-11-30,425.5735251576587,SQL Database,azure-resource-281
+2026-11-29,474.10911682112146,SQL Database,azure-resource-282
+2026-11-10,443.5790076710421,Storage,azure-resource-283
+2026-11-17,372.14281821029255,Virtual Machines,azure-resource-284
+2026-11-02,145.9576930652275,SQL Database,azure-resource-285
+2026-11-06,147.99186063175955,Storage,azure-resource-286
+2026-11-26,482.0465570185586,SQL Database,azure-resource-287
+2026-11-05,15.039403008489094,Storage,azure-resource-288
+2026-11-28,360.8644868886508,SQL Database,azure-resource-289
+2026-11-30,356.06061965207846,Virtual Machines,azure-resource-290
+2026-11-09,315.11787506540077,Virtual Machines,azure-resource-291
+2026-11-05,495.15333458256424,SQL Database,azure-resource-292
+2026-11-18,162.82092352422535,Storage,azure-resource-293
+2026-11-26,176.5862132586916,SQL Database,azure-resource-294
+2026-11-20,48.68030744381222,Storage,azure-resource-295
+2026-11-09,226.97108690643134,SQL Database,azure-resource-296
+2026-11-17,137.91377785507558,Storage,azure-resource-297
+2026-11-27,178.25948406704566,Virtual Machines,azure-resource-298
+2026-11-17,418.94017722525757,SQL Database,azure-resource-299
+2026-11-12,468.38741162847293,Virtual Machines,azure-resource-300
+2026-11-07,101.00920528254096,Virtual Machines,azure-resource-301
+2026-11-27,192.52937646119827,SQL Database,azure-resource-302
+2026-11-03,465.0289754365431,SQL Database,azure-resource-303
+2026-11-10,40.28614573771909,Storage,azure-resource-304
+2026-11-02,55.25665877457547,Storage,azure-resource-305
+2026-11-25,89.7675847110524,Virtual Machines,azure-resource-306
+2026-11-03,301.65428872216864,Storage,azure-resource-307
+2026-11-16,83.73141279293876,Storage,azure-resource-308
+2026-11-02,484.35742691085943,SQL Database,azure-resource-309
+2026-11-28,228.89011835667498,Storage,azure-resource-310
+2026-11-24,255.74380057158152,Virtual Machines,azure-resource-311
+2026-11-10,130.86272174464918,Storage,azure-resource-312
+2026-11-06,240.7705236930194,Virtual Machines,azure-resource-313
+2026-11-22,334.33767999213563,SQL Database,azure-resource-314
+2026-11-26,378.07679710748096,Virtual Machines,azure-resource-315
+2026-11-11,379.39536052785735,Storage,azure-resource-316
+2026-11-23,293.1666452201033,SQL Database,azure-resource-317
+2026-11-07,453.13628974699003,Storage,azure-resource-318
+2026-11-27,410.5298451799936,SQL Database,azure-resource-319
+2026-11-29,380.9535762023265,SQL Database,azure-resource-320
+2026-11-15,37.246705623425704,Storage,azure-resource-321
+2026-11-06,13.370201487628163,Storage,azure-resource-322
+2026-11-20,114.09916582578175,SQL Database,azure-resource-323
+2026-11-27,335.1265610175916,SQL Database,azure-resource-324
+2026-11-09,211.48676955244744,Storage,azure-resource-325
+2026-11-22,207.17906705666275,Virtual Machines,azure-resource-326
+2026-11-20,443.4475752325107,Storage,azure-resource-327
+2026-11-12,448.825795584601,SQL Database,azure-resource-328
+2026-11-19,455.495879386257,Storage,azure-resource-329
+2026-11-20,163.8002574923634,Virtual Machines,azure-resource-330
+2026-11-03,348.6173482422383,Storage,azure-resource-331
+2026-11-15,143.1002588244411,SQL Database,azure-resource-332
+2026-11-02,103.3988182064804,Storage,azure-resource-333
+2026-11-30,100.46990410021091,SQL Database,azure-resource-334
+2026-11-21,177.63273422316107,SQL Database,azure-resource-335
+2026-11-02,220.67923369211263,Storage,azure-resource-336
+2026-11-22,417.16509381698353,SQL Database,azure-resource-337
+2026-11-03,68.74663580162893,SQL Database,azure-resource-338
+2026-11-06,370.1136652234982,Virtual Machines,azure-resource-339
+2026-11-15,270.4129079527596,Virtual Machines,azure-resource-340
+2026-11-27,151.0932179112363,Virtual Machines,azure-resource-341
+2026-11-10,251.48159642108405,Virtual Machines,azure-resource-342
+2026-11-09,156.9716141907411,SQL Database,azure-resource-343
+2026-11-01,302.0801580667699,Storage,azure-resource-344
+2026-11-16,222.58352219906965,SQL Database,azure-resource-345
+2026-11-06,90.55870924865057,SQL Database,azure-resource-346
+2026-11-09,67.12570653229139,SQL Database,azure-resource-347
+2026-11-27,277.88088421534377,Storage,azure-resource-348
+2026-11-04,452.1823863101907,Virtual Machines,azure-resource-349
+2026-11-27,178.53926641326592,SQL Database,azure-resource-350
+2026-11-28,369.17005253908536,SQL Database,azure-resource-351
+2026-11-02,332.7440639204858,Virtual Machines,azure-resource-352
+2026-11-29,466.4619080116457,SQL Database,azure-resource-353
+2026-11-04,412.280698476579,Storage,azure-resource-354
+2026-11-01,287.63657686367685,SQL Database,azure-resource-355
+2026-11-19,331.94494413471256,SQL Database,azure-resource-356
+2026-11-26,450.2093686261771,Virtual Machines,azure-resource-357
+2026-11-25,205.76420444759805,SQL Database,azure-resource-358
+2026-11-10,170.1294058703109,SQL Database,azure-resource-359
+2026-11-21,15.297430981246206,Storage,azure-resource-360
+2026-11-15,415.01002635381747,Virtual Machines,azure-resource-361
+2026-11-27,402.4805431976488,Virtual Machines,azure-resource-362
+2026-11-22,61.18271386907418,Storage,azure-resource-363
+2026-11-19,292.6601167550231,SQL Database,azure-resource-364
+2026-11-16,237.35103210177482,Virtual Machines,azure-resource-365
+2026-11-21,68.16745679946462,Virtual Machines,azure-resource-366
+2026-11-27,490.47843125975453,SQL Database,azure-resource-367
+2026-11-24,115.20098485704416,SQL Database,azure-resource-368
+2026-11-22,42.94474824437496,Virtual Machines,azure-resource-369
+2026-11-04,301.4752159559357,SQL Database,azure-resource-370
+2026-11-02,372.044671795186,Virtual Machines,azure-resource-371
+2026-11-30,25.897288563121613,SQL Database,azure-resource-372
+2026-11-25,332.77164297624086,SQL Database,azure-resource-373
+2026-11-13,270.8230192162127,Storage,azure-resource-374
+2026-11-28,60.599854348773725,SQL Database,azure-resource-375
+2026-11-01,94.53669970371742,Storage,azure-resource-376
+2026-11-17,288.3074056848794,SQL Database,azure-resource-377
+2026-11-13,155.2152306215113,Virtual Machines,azure-resource-378
+2026-11-04,469.77470703914486,Virtual Machines,azure-resource-379
+2026-11-07,411.1827124471849,SQL Database,azure-resource-380
+2026-11-17,491.94793119169486,SQL Database,azure-resource-381
+2026-11-09,137.23871108570285,Virtual Machines,azure-resource-382
+2026-11-04,485.16458007100874,SQL Database,azure-resource-383
+2026-11-19,221.30459619786336,Storage,azure-resource-384
+2026-11-01,180.28420970373978,Storage,azure-resource-385
+2026-11-10,34.67126821498309,Storage,azure-resource-386
+2026-11-04,35.85497635120528,Storage,azure-resource-387
+2026-11-09,349.0855154138608,Storage,azure-resource-388
+2026-11-13,234.38520727267368,SQL Database,azure-resource-389
+2026-11-14,120.9955967576918,SQL Database,azure-resource-390
+2026-11-10,310.845450099364,Storage,azure-resource-391
+2026-11-06,133.90047794255446,SQL Database,azure-resource-392
+2026-11-16,293.03955962876705,SQL Database,azure-resource-393
+2026-11-06,186.01228602151826,Storage,azure-resource-394
+2026-11-17,413.5405910397913,SQL Database,azure-resource-395
+2026-11-10,412.14111877572185,SQL Database,azure-resource-396
+2026-11-18,243.90169507997663,SQL Database,azure-resource-397
+2026-11-27,181.90136357415764,Storage,azure-resource-398
+2026-11-22,187.65430031395633,SQL Database,azure-resource-399
+2026-11-18,404.80011757742676,Virtual Machines,azure-resource-400
+2026-11-03,170.80794657082987,Virtual Machines,azure-resource-401
+2026-11-20,112.43909311635456,Storage,azure-resource-402
+2026-11-27,51.49728751890034,Virtual Machines,azure-resource-403
+2026-11-21,238.67962923336012,Storage,azure-resource-404
+2026-11-25,246.24472847072252,Virtual Machines,azure-resource-405
+2026-11-28,422.0452680974245,Virtual Machines,azure-resource-406
+2026-11-15,118.40696125857134,Virtual Machines,azure-resource-407
+2026-11-15,196.68572409751596,Storage,azure-resource-408
+2026-11-04,406.11881205790854,Storage,azure-resource-409
+2026-11-29,413.57556926699704,SQL Database,azure-resource-410
+2026-11-27,198.45942722959643,Storage,azure-resource-411
+2026-11-09,234.97077141047365,Virtual Machines,azure-resource-412
+2026-11-27,158.61008651614864,Virtual Machines,azure-resource-413
+2026-11-26,466.9518904254629,Storage,azure-resource-414
+2026-11-19,68.13544521337435,Storage,azure-resource-415
+2026-11-24,467.5372172707203,Storage,azure-resource-416
+2026-11-28,345.0945613993182,SQL Database,azure-resource-417
+2026-11-17,270.4703548164983,Virtual Machines,azure-resource-418
+2026-11-11,26.00293978440298,SQL Database,azure-resource-419
+2026-11-25,243.04213399278407,SQL Database,azure-resource-420
+2026-11-09,209.79657145133882,Virtual Machines,azure-resource-421
+2026-11-10,88.99721786781005,Virtual Machines,azure-resource-422
+2026-11-18,331.6407057153219,Storage,azure-resource-423
+2026-11-20,485.86394461046007,Storage,azure-resource-424
+2026-11-13,285.4725174216173,SQL Database,azure-resource-425
+2026-11-08,360.2291054575335,Storage,azure-resource-426
+2026-11-07,43.54072175734822,Storage,azure-resource-427
+2026-11-17,214.65682795032743,Virtual Machines,azure-resource-428
+2026-11-21,67.01565773060298,Virtual Machines,azure-resource-429
+2026-11-23,310.2699594128901,Storage,azure-resource-430
+2026-11-15,469.85625752493576,Virtual Machines,azure-resource-431
+2026-11-20,334.2710889111029,Storage,azure-resource-432
+2026-11-15,47.63349367406655,Virtual Machines,azure-resource-433
+2026-11-01,183.78644044269058,Virtual Machines,azure-resource-434
+2026-11-25,279.8250559260172,Virtual Machines,azure-resource-435
+2026-11-14,207.5718005052936,Virtual Machines,azure-resource-436
+2026-11-05,418.48556513283444,Storage,azure-resource-437
+2026-11-11,409.1887923078947,SQL Database,azure-resource-438
+2026-11-16,309.7971998505785,Virtual Machines,azure-resource-439
+2026-11-02,192.99439311502556,Storage,azure-resource-440
+2026-11-08,135.1148231439896,Storage,azure-resource-441
+2026-11-11,61.87841592443336,Virtual Machines,azure-resource-442
+2026-11-29,183.89986490841147,SQL Database,azure-resource-443
+2026-11-18,212.45453343178258,Virtual Machines,azure-resource-444
+2026-11-03,341.1532333009961,Storage,azure-resource-445
+2026-11-30,332.498313905811,SQL Database,azure-resource-446
+2026-11-26,44.35298842421591,Storage,azure-resource-447
+2026-11-01,203.67706456126731,Virtual Machines,azure-resource-448
+2026-11-11,99.07164493650734,SQL Database,azure-resource-449
+2026-11-16,86.83822560523478,Storage,azure-resource-450
+2026-11-18,415.3780533712505,Storage,azure-resource-451
+2026-11-30,30.53845619096619,Storage,azure-resource-452
+2026-11-16,215.39960919203946,Virtual Machines,azure-resource-453
+2026-11-23,92.41979132559392,SQL Database,azure-resource-454
+2026-11-10,440.87180568245225,Virtual Machines,azure-resource-455
+2026-11-18,282.9498515047672,Virtual Machines,azure-resource-456
+2026-11-06,123.37651182465554,Virtual Machines,azure-resource-457
+2026-11-19,256.1893707115245,SQL Database,azure-resource-458
+2026-11-04,368.42831625452675,Virtual Machines,azure-resource-459
+2026-11-27,479.47782437052257,Virtual Machines,azure-resource-460
+2026-11-13,118.01854208025527,Virtual Machines,azure-resource-461
+2026-11-24,444.2290683433791,Virtual Machines,azure-resource-462
+2026-11-14,467.80901594207023,Storage,azure-resource-463
+2026-11-03,459.04606682071244,Virtual Machines,azure-resource-464
+2026-11-10,321.35303486233585,Storage,azure-resource-465
+2026-11-06,318.61212067300676,Virtual Machines,azure-resource-466
+2026-11-01,207.57321026007315,SQL Database,azure-resource-467
+2026-11-23,378.67496232885605,Storage,azure-resource-468
+2026-11-24,270.33406899195666,Storage,azure-resource-469
+2026-11-27,341.9446549018643,Storage,azure-resource-470
+2026-11-14,219.94437288590976,Storage,azure-resource-471
+2026-11-08,368.43326738113814,SQL Database,azure-resource-472
+2026-11-19,413.99104362622904,Virtual Machines,azure-resource-473
+2026-11-14,81.7537657353799,Storage,azure-resource-474
+2026-11-10,418.13556063137173,SQL Database,azure-resource-475
+2026-11-17,274.74530057725053,Storage,azure-resource-476
+2026-11-09,423.8862954542099,Virtual Machines,azure-resource-477
+2026-11-29,221.33783610709716,Storage,azure-resource-478
+2026-11-06,195.72983783768717,SQL Database,azure-resource-479
+2026-11-11,458.379758933439,Virtual Machines,azure-resource-480
+2026-11-25,133.07294109871663,SQL Database,azure-resource-481
+2026-11-07,423.6640393902101,Virtual Machines,azure-resource-482
+2026-11-17,247.17008052960801,Virtual Machines,azure-resource-483
+2026-11-28,261.90676685011726,Virtual Machines,azure-resource-484
+2026-11-28,161.14945792984716,Storage,azure-resource-485
+2026-11-01,290.7906783033177,SQL Database,azure-resource-486
+2026-11-22,169.35348617534353,SQL Database,azure-resource-487
+2026-11-05,29.242012978409633,SQL Database,azure-resource-488
+2026-11-09,143.27931661873447,Virtual Machines,azure-resource-489
+2026-11-18,13.125731269229433,Storage,azure-resource-490
+2026-11-24,489.39384565785974,Virtual Machines,azure-resource-491
+2026-11-27,483.2161328116763,SQL Database,azure-resource-492
+2026-11-21,203.62609576142947,Storage,azure-resource-493
+2026-11-02,366.90171862642654,Storage,azure-resource-494
+2026-11-29,179.44498822110825,Storage,azure-resource-495
+2026-11-26,338.83564697212825,SQL Database,azure-resource-496
+2026-11-11,404.66072109252974,Storage,azure-resource-497
+2026-11-27,473.91055989919795,Storage,azure-resource-498
+2026-11-28,206.10401516633928,Virtual Machines,azure-resource-499
+2026-11-06,393.81601164846336,Virtual Machines,azure-resource-500
+2026-11-26,140.3049408097382,Storage,azure-resource-501
+2026-11-08,495.2628288588877,Storage,azure-resource-502
+2026-11-04,22.62710339453206,Virtual Machines,azure-resource-503
+2026-11-18,305.7291151855493,Virtual Machines,azure-resource-504
+2026-11-28,333.1579310091503,Virtual Machines,azure-resource-505
+2026-11-11,347.14232296632315,SQL Database,azure-resource-506
+2026-11-05,68.98991360665362,SQL Database,azure-resource-507
+2026-11-15,469.8795939018339,Virtual Machines,azure-resource-508
+2026-11-28,98.77980673454057,Storage,azure-resource-509
+2026-11-18,315.14916758752213,Virtual Machines,azure-resource-510
+2026-11-02,119.11127877031163,SQL Database,azure-resource-511
+2026-11-22,160.53604434042273,Storage,azure-resource-512
+2026-11-11,277.76468544678096,SQL Database,azure-resource-513
+2026-11-26,214.42477509664246,Storage,azure-resource-514
+2026-11-25,88.51054447848809,SQL Database,azure-resource-515
+2026-11-13,93.75883718621566,Storage,azure-resource-516
+2026-11-04,214.89094619977183,Storage,azure-resource-517
+2026-11-22,381.06865935499536,Storage,azure-resource-518
+2026-11-07,450.0026769554164,Storage,azure-resource-519
+2026-11-29,51.22255450709759,SQL Database,azure-resource-520
+2026-11-11,202.62091470410653,SQL Database,azure-resource-521
+2026-11-22,59.12032622420955,Storage,azure-resource-522
+2026-11-24,18.130315509972963,Storage,azure-resource-523
+2026-11-04,334.2421544955387,SQL Database,azure-resource-524
+2026-11-28,305.200226563628,Storage,azure-resource-525
+2026-11-15,89.87936576929424,Storage,azure-resource-526
+2026-11-01,124.56828821560141,Storage,azure-resource-527
+2026-11-23,21.616799285814007,Virtual Machines,azure-resource-528
+2026-11-03,419.1241307902578,Storage,azure-resource-529
+2026-11-14,487.59839206379024,Virtual Machines,azure-resource-530
+2026-11-06,76.3751730293985,Storage,azure-resource-531
+2026-11-18,123.42285474499607,SQL Database,azure-resource-532
+2026-11-25,435.5206667339977,Virtual Machines,azure-resource-533
+2026-11-01,463.96726099853055,Virtual Machines,azure-resource-534
+2026-11-06,215.61741757533707,Storage,azure-resource-535
+2026-11-06,34.80501141184632,Storage,azure-resource-536
+2026-11-21,29.301998509481507,Virtual Machines,azure-resource-537
+2026-11-16,291.2354343738151,SQL Database,azure-resource-538
+2026-11-29,202.51860335765772,SQL Database,azure-resource-539
+2026-11-05,24.03968951305071,Storage,azure-resource-540
+2026-11-17,295.7936722331528,SQL Database,azure-resource-541
+2026-11-10,15.538242928621012,SQL Database,azure-resource-542
+2026-11-28,395.81225949314376,Storage,azure-resource-543
+2026-11-21,160.15208312465208,SQL Database,azure-resource-544
+2026-11-18,29.72642147452373,Storage,azure-resource-545
+2026-11-07,298.2925882817451,Virtual Machines,azure-resource-546
+2026-11-03,204.8653630721968,Storage,azure-resource-547
+2026-11-13,487.16220254500325,Virtual Machines,azure-resource-548
+2026-11-15,276.65734462681405,Virtual Machines,azure-resource-549
+2026-11-20,144.86719870813405,SQL Database,azure-resource-550
+2026-11-19,357.62504367064764,SQL Database,azure-resource-551
+2026-11-03,143.03108124592856,SQL Database,azure-resource-552
+2026-11-04,453.0792127897069,Storage,azure-resource-553
+2026-11-05,193.61376554861445,SQL Database,azure-resource-554
+2026-11-01,279.43559576034056,Virtual Machines,azure-resource-555
+2026-11-04,34.780820873872145,SQL Database,azure-resource-556
+2026-11-12,218.7994065965931,SQL Database,azure-resource-557
+2026-11-28,417.8581344338875,Storage,azure-resource-558
+2026-11-27,404.76791462803754,Storage,azure-resource-559
+2026-11-24,119.91609383822787,Virtual Machines,azure-resource-560
+2026-11-10,120.77874479517571,Storage,azure-resource-561
+2026-11-23,410.479602984486,SQL Database,azure-resource-562
+2026-11-25,465.8952258829695,Storage,azure-resource-563
+2026-11-21,56.72685142377174,Virtual Machines,azure-resource-564
+2026-11-29,230.52873331885039,SQL Database,azure-resource-565
+2026-11-26,175.3525966924722,Virtual Machines,azure-resource-566
+2026-11-20,436.63734317414526,Storage,azure-resource-567
+2026-11-24,50.9272081932092,Storage,azure-resource-568
+2026-11-25,113.45171185343833,Virtual Machines,azure-resource-569
+2026-11-13,378.7094854173822,SQL Database,azure-resource-570
+2026-11-23,35.13398600079564,Storage,azure-resource-571
+2026-11-14,251.34233655000173,Storage,azure-resource-572
+2026-11-23,226.6324469930628,SQL Database,azure-resource-573
+2026-11-05,173.85657770448685,Storage,azure-resource-574
+2026-11-04,203.34043450627266,Virtual Machines,azure-resource-575
+2026-11-14,269.6708875958141,Storage,azure-resource-576
+2026-11-10,89.07000561030773,Storage,azure-resource-577
+2026-11-17,290.27798035896046,SQL Database,azure-resource-578
+2026-11-10,404.6618413569933,Virtual Machines,azure-resource-579
+2026-11-26,382.4788555971779,SQL Database,azure-resource-580
+2026-11-07,85.4109532999491,Storage,azure-resource-581
+2026-11-16,83.13224017332222,Storage,azure-resource-582
+2026-11-01,141.40544019500751,SQL Database,azure-resource-583
+2026-11-17,186.92661590710824,SQL Database,azure-resource-584
+2026-11-21,210.14323489015646,SQL Database,azure-resource-585
+2026-11-29,343.0516362483392,Virtual Machines,azure-resource-586
+2026-11-09,37.77341176125935,Storage,azure-resource-587
+2026-11-06,26.98962507077253,SQL Database,azure-resource-588
+2026-11-19,202.03617584251543,Storage,azure-resource-589
+2026-11-13,351.6102091476104,Virtual Machines,azure-resource-590
+2026-11-03,104.78331804867646,Virtual Machines,azure-resource-591
+2026-11-07,324.33719581556335,Virtual Machines,azure-resource-592
+2026-11-22,137.31578759074674,Virtual Machines,azure-resource-593
+2026-11-09,444.18219331862304,Storage,azure-resource-594
+2026-11-22,448.8880726906421,Virtual Machines,azure-resource-595
+2026-11-05,155.67073009784997,Virtual Machines,azure-resource-596
+2026-11-10,122.69693944198785,SQL Database,azure-resource-597
+2026-11-23,211.5389463124533,Virtual Machines,azure-resource-598
+2026-11-17,127.86047673827288,SQL Database,azure-resource-599
+2026-11-12,339.4680832129348,Virtual Machines,azure-resource-600
+2026-11-23,414.7716954286599,Virtual Machines,azure-resource-601
+2026-11-16,339.8151441464963,SQL Database,azure-resource-602
+2026-11-03,413.93171915218124,Virtual Machines,azure-resource-603
+2026-11-30,204.52615948166232,Storage,azure-resource-604
+2026-11-25,86.59531564734182,Storage,azure-resource-605
+2026-11-22,371.59596422482014,Virtual Machines,azure-resource-606
+2026-11-09,186.6325075193614,Storage,azure-resource-607
+2026-11-29,338.92270436227494,SQL Database,azure-resource-608
+2026-11-15,142.6155315710652,Virtual Machines,azure-resource-609
+2026-11-05,49.80252105526961,Virtual Machines,azure-resource-610
+2026-11-23,496.365079789004,SQL Database,azure-resource-611
+2026-11-13,86.53873888599365,SQL Database,azure-resource-612
+2026-11-14,494.3262870421057,SQL Database,azure-resource-613
+2026-11-20,488.86716695755916,Virtual Machines,azure-resource-614
+2026-11-15,398.97087091493944,SQL Database,azure-resource-615
+2026-11-16,333.11725142017883,SQL Database,azure-resource-616
+2026-11-23,293.1254546230315,Storage,azure-resource-617
+2026-11-13,434.389757235139,Storage,azure-resource-618
+2026-11-17,151.8253655935491,Virtual Machines,azure-resource-619
+2026-11-23,239.16379411758976,Storage,azure-resource-620
+2026-11-08,313.50108498958593,Storage,azure-resource-621
+2026-11-21,211.48333317605062,SQL Database,azure-resource-622
+2026-11-02,219.4683625042313,SQL Database,azure-resource-623
+2026-11-05,171.83948707602136,Storage,azure-resource-624
+2026-11-06,286.47359017542266,Storage,azure-resource-625
+2026-11-12,426.7815187274068,Storage,azure-resource-626
+2026-11-18,108.74890522309329,Virtual Machines,azure-resource-627
+2026-11-30,467.87218898918627,Virtual Machines,azure-resource-628
+2026-11-22,347.65295033663256,Virtual Machines,azure-resource-629
+2026-11-22,413.4038742132148,Storage,azure-resource-630
+2026-11-01,282.5334393887057,Storage,azure-resource-631
+2026-11-30,391.9631836977911,Virtual Machines,azure-resource-632
+2026-11-17,17.938194696338932,Virtual Machines,azure-resource-633
+2026-11-30,411.00640814197226,Storage,azure-resource-634
+2026-11-11,29.668040951829592,SQL Database,azure-resource-635
+2026-11-10,446.05755441780263,Virtual Machines,azure-resource-636
+2026-11-19,496.0617461469352,Storage,azure-resource-637
+2026-11-14,154.09305646662114,Storage,azure-resource-638
+2026-11-26,113.0560925800389,SQL Database,azure-resource-639
+2026-11-10,385.0280482904399,Storage,azure-resource-640
+2026-11-15,133.9829070509241,Storage,azure-resource-641
+2026-11-28,434.1255677543797,Virtual Machines,azure-resource-642
+2026-11-19,60.392870157163586,Virtual Machines,azure-resource-643
+2026-11-04,71.71804622588554,SQL Database,azure-resource-644
+2026-11-02,489.78426199930163,SQL Database,azure-resource-645
+2026-11-09,340.1810601523023,Storage,azure-resource-646
+2026-11-10,424.9747399701869,Virtual Machines,azure-resource-647
+2026-11-28,168.92139490224383,SQL Database,azure-resource-648
+2026-11-11,341.47703726509616,SQL Database,azure-resource-649
+2026-11-14,301.17849538121266,SQL Database,azure-resource-650
+2026-11-07,305.54355886024405,Storage,azure-resource-651
+2026-11-23,344.44090517348354,Virtual Machines,azure-resource-652
+2026-11-15,291.9259948332583,SQL Database,azure-resource-653
+2026-11-22,220.2405609583063,Virtual Machines,azure-resource-654
+2026-11-19,145.20212024646796,SQL Database,azure-resource-655
+2026-11-22,386.604852147469,SQL Database,azure-resource-656
+2026-11-15,120.87349070156124,Virtual Machines,azure-resource-657
+2026-11-30,349.25361001566296,Virtual Machines,azure-resource-658
+2026-11-28,124.33308309817005,Virtual Machines,azure-resource-659
+2026-11-24,316.4117832776824,Storage,azure-resource-660
+2026-11-08,376.0683508932242,SQL Database,azure-resource-661
+2026-11-11,117.16980556420421,Storage,azure-resource-662
+2026-11-29,39.37221742204106,Virtual Machines,azure-resource-663
+2026-11-09,74.1771340671453,SQL Database,azure-resource-664
+2026-11-15,306.93851396280246,Storage,azure-resource-665
+2026-11-01,426.2287390506104,SQL Database,azure-resource-666
+2026-11-30,32.04844240535794,Storage,azure-resource-667
+2026-11-01,369.7341169304067,Virtual Machines,azure-resource-668
+2026-11-19,177.24613651552554,Storage,azure-resource-669
+2026-11-03,244.47890126056603,SQL Database,azure-resource-670
+2026-11-10,465.14117942432716,SQL Database,azure-resource-671
+2026-11-08,172.66603732056427,SQL Database,azure-resource-672
+2026-11-15,238.01509763034818,SQL Database,azure-resource-673
+2026-11-10,16.70438323273374,Virtual Machines,azure-resource-674
+2026-11-01,49.9833728023708,Storage,azure-resource-675
+2026-11-29,136.70987965604417,Virtual Machines,azure-resource-676
+2026-11-18,23.647598002326458,Virtual Machines,azure-resource-677
+2026-11-02,319.373909763643,Virtual Machines,azure-resource-678
+2026-11-19,218.93519483279505,SQL Database,azure-resource-679
+2026-11-13,278.5911493367308,SQL Database,azure-resource-680
+2026-11-22,95.57712108920148,SQL Database,azure-resource-681
+2026-11-01,155.0066944239419,Storage,azure-resource-682
+2026-11-02,335.2739926778353,SQL Database,azure-resource-683
+2026-11-29,482.99833457889594,Storage,azure-resource-684
+2026-11-16,34.704219065082505,SQL Database,azure-resource-685
+2026-11-15,446.2883172190804,SQL Database,azure-resource-686
+2026-11-13,292.6717886424921,Virtual Machines,azure-resource-687
+2026-11-16,286.3205877102556,Virtual Machines,azure-resource-688
+2026-11-17,255.13648225180256,Virtual Machines,azure-resource-689
+2026-11-21,44.00310209304986,Storage,azure-resource-690
+2026-11-29,54.03965735071873,Storage,azure-resource-691
+2026-11-29,304.44688277295216,SQL Database,azure-resource-692
+2026-11-07,177.06970000342358,Storage,azure-resource-693
+2026-11-24,459.46135262306353,SQL Database,azure-resource-694
+2026-11-26,209.2293633061414,Storage,azure-resource-695
+2026-11-17,80.20791476429413,Storage,azure-resource-696
+2026-11-07,360.21222841599763,Storage,azure-resource-697
+2026-11-13,153.7431765060948,Virtual Machines,azure-resource-698
+2026-11-05,267.48045060438767,Storage,azure-resource-699
+2026-11-26,351.9380648975333,Virtual Machines,azure-resource-700
+2026-11-17,451.1294144890145,Virtual Machines,azure-resource-701
+2026-11-03,398.1736854528213,Storage,azure-resource-702
+2026-11-07,341.41692325763483,SQL Database,azure-resource-703
+2026-11-26,343.0202593736204,SQL Database,azure-resource-704
+2026-11-17,473.5030755757224,SQL Database,azure-resource-705
+2026-11-07,154.95380777330266,Storage,azure-resource-706
+2026-11-21,10.54492615613183,SQL Database,azure-resource-707
+2026-11-01,143.25773410511735,Virtual Machines,azure-resource-708
+2026-11-17,116.76677601710455,SQL Database,azure-resource-709
+2026-11-30,334.2989467058591,Storage,azure-resource-710
+2026-11-17,320.5186838851092,SQL Database,azure-resource-711
+2026-11-11,300.7960775253147,Virtual Machines,azure-resource-712
+2026-11-25,17.959287172632315,Storage,azure-resource-713
+2026-11-27,367.10124668081727,SQL Database,azure-resource-714
+2026-11-29,168.52990211789086,Storage,azure-resource-715
+2026-11-03,335.87743461324925,Storage,azure-resource-716
+2026-11-15,282.7234299660551,Storage,azure-resource-717
+2026-11-29,177.9381534596745,SQL Database,azure-resource-718
+2026-11-21,75.94237088101279,Storage,azure-resource-719
+2026-11-11,56.26525985363566,SQL Database,azure-resource-720
+2026-11-26,417.44398322498955,Virtual Machines,azure-resource-721
+2026-11-28,460.0147956199634,SQL Database,azure-resource-722
+2026-11-16,328.3961429145068,Virtual Machines,azure-resource-723
+2026-11-25,60.68271628163685,SQL Database,azure-resource-724
+2026-11-22,206.99333627523797,Storage,azure-resource-725
+2026-11-28,367.180208051527,SQL Database,azure-resource-726
+2026-11-09,392.11223316493334,Storage,azure-resource-727
+2026-11-24,67.92712492263341,Virtual Machines,azure-resource-728
+2026-11-24,10.015052234237384,SQL Database,azure-resource-729
+2026-11-01,358.94715248149646,Storage,azure-resource-730
+2026-11-29,184.73212623324076,Virtual Machines,azure-resource-731
+2026-11-25,134.69585249294752,Virtual Machines,azure-resource-732
+2026-11-22,16.319760196867463,SQL Database,azure-resource-733
+2026-11-16,274.74670931313483,Virtual Machines,azure-resource-734
+2026-11-09,427.06386035873106,Storage,azure-resource-735
+2026-11-19,479.2395066735681,Virtual Machines,azure-resource-736
+2026-11-12,287.21502580051174,Virtual Machines,azure-resource-737
+2026-11-19,262.08605059254813,Storage,azure-resource-738
+2026-11-22,51.67762888972814,Virtual Machines,azure-resource-739
+2026-11-09,278.9476727558739,Virtual Machines,azure-resource-740
+2026-11-07,196.18974869304336,Virtual Machines,azure-resource-741
+2026-11-14,307.4962876329527,Virtual Machines,azure-resource-742
+2026-11-29,200.47591045950787,Storage,azure-resource-743
+2026-11-19,127.7465704906797,Virtual Machines,azure-resource-744
+2026-11-19,56.53298486190449,Storage,azure-resource-745
+2026-11-02,164.31003784855892,Virtual Machines,azure-resource-746
+2026-11-09,57.35596880099862,Virtual Machines,azure-resource-747
+2026-11-13,96.67950590375213,Virtual Machines,azure-resource-748
+2026-11-15,493.7947177039775,Virtual Machines,azure-resource-749
+2026-11-03,227.61074288424314,Storage,azure-resource-750
+2026-11-11,270.6171655874581,Storage,azure-resource-751
+2026-11-21,438.0730790812355,Storage,azure-resource-752
+2026-11-14,497.828761240437,SQL Database,azure-resource-753
+2026-11-30,295.53008017889397,Virtual Machines,azure-resource-754
+2026-11-25,408.1121723116441,Virtual Machines,azure-resource-755
+2026-11-08,170.20110192497089,Storage,azure-resource-756
+2026-11-18,159.81453914917265,SQL Database,azure-resource-757
+2026-11-19,207.3248232873345,Virtual Machines,azure-resource-758
+2026-11-16,339.5285587100881,Storage,azure-resource-759
+2026-11-02,344.2739277349984,Virtual Machines,azure-resource-760
+2026-11-08,164.4673229782309,Virtual Machines,azure-resource-761
+2026-11-22,75.27286282694806,Storage,azure-resource-762
+2026-11-06,319.8741656680992,Storage,azure-resource-763
+2026-11-12,72.8796724724946,Virtual Machines,azure-resource-764
+2026-11-15,293.46132903237174,Virtual Machines,azure-resource-765
+2026-11-25,349.7768427475914,Storage,azure-resource-766
+2026-11-08,353.2996332332813,Virtual Machines,azure-resource-767
+2026-11-04,379.2013342232024,Virtual Machines,azure-resource-768
+2026-11-15,437.70111656717563,Storage,azure-resource-769
+2026-11-28,254.97990606274632,Virtual Machines,azure-resource-770
+2026-11-20,367.82210286948987,Virtual Machines,azure-resource-771
+2026-11-25,313.39464032925997,SQL Database,azure-resource-772
+2026-11-17,101.45357050086446,Storage,azure-resource-773
+2026-11-13,22.587925986010003,SQL Database,azure-resource-774
+2026-11-18,149.42527898169755,SQL Database,azure-resource-775
+2026-11-02,227.0865161054335,SQL Database,azure-resource-776
+2026-11-13,312.3819127700416,Virtual Machines,azure-resource-777
+2026-11-13,426.48007194657066,Virtual Machines,azure-resource-778
+2026-11-22,106.16040118602116,SQL Database,azure-resource-779
+2026-11-15,71.51939705025377,SQL Database,azure-resource-780
+2026-11-20,482.10517426242046,SQL Database,azure-resource-781
+2026-11-29,62.941834094439486,Virtual Machines,azure-resource-782
+2026-11-27,244.4606243525227,SQL Database,azure-resource-783
+2026-11-10,296.9262271087179,SQL Database,azure-resource-784
+2026-11-29,275.27346624464474,Storage,azure-resource-785
+2026-11-03,52.15575694614217,Storage,azure-resource-786
+2026-11-19,37.94318786177349,Virtual Machines,azure-resource-787
+2026-11-03,61.68687945590748,Storage,azure-resource-788
+2026-11-22,296.9379650975801,Storage,azure-resource-789
+2026-11-14,276.72899494081736,Storage,azure-resource-790
+2026-11-08,124.53298809800468,Virtual Machines,azure-resource-791
+2026-11-27,322.50932950433986,Storage,azure-resource-792
+2026-11-23,411.8330760072682,Virtual Machines,azure-resource-793
+2026-11-30,30.373690324830946,SQL Database,azure-resource-794
+2026-11-04,254.0836723385408,Storage,azure-resource-795
+2026-11-27,347.76210193031824,Virtual Machines,azure-resource-796
+2026-11-28,133.63284426414668,Storage,azure-resource-797
+2026-11-20,160.80774359364307,SQL Database,azure-resource-798
+2026-11-11,310.68257246479806,Virtual Machines,azure-resource-799
+2026-11-26,449.9882937874311,Virtual Machines,azure-resource-800
+2026-11-11,406.8629659484207,Virtual Machines,azure-resource-801
+2026-11-27,295.7338073587959,SQL Database,azure-resource-802
+2026-11-30,367.8086417010521,SQL Database,azure-resource-803
+2026-11-11,188.76301040182136,SQL Database,azure-resource-804
+2026-11-02,324.0731087683913,Virtual Machines,azure-resource-805
+2026-11-30,238.4289796525029,SQL Database,azure-resource-806
+2026-11-17,103.06870686420484,Storage,azure-resource-807
+2026-11-09,353.85175419985603,SQL Database,azure-resource-808
+2026-11-28,282.6676723009228,Virtual Machines,azure-resource-809
+2026-11-28,185.72457515725978,Storage,azure-resource-810
+2026-11-02,456.55620313852904,SQL Database,azure-resource-811
+2026-11-29,20.257717735099302,Storage,azure-resource-812
+2026-11-24,164.72884411225306,Storage,azure-resource-813
+2026-11-15,37.87188491104681,Virtual Machines,azure-resource-814
+2026-11-16,385.5983849485973,Storage,azure-resource-815
+2026-11-25,354.0326525157584,Storage,azure-resource-816
+2026-11-04,172.36258718079534,Virtual Machines,azure-resource-817
+2026-11-08,341.0748220814658,Virtual Machines,azure-resource-818
+2026-11-09,204.00924083601544,Virtual Machines,azure-resource-819
+2026-11-26,380.5643577969928,Storage,azure-resource-820
+2026-11-26,232.54999474098597,Storage,azure-resource-821
+2026-11-05,212.0170666375161,Storage,azure-resource-822
+2026-11-16,468.01765858926746,Virtual Machines,azure-resource-823
+2026-11-13,132.93075894644312,SQL Database,azure-resource-824
+2026-11-30,69.01919659831705,Storage,azure-resource-825
+2026-11-07,296.42612549713454,SQL Database,azure-resource-826
+2026-11-26,484.96768801924765,Virtual Machines,azure-resource-827
+2026-11-20,195.14121472632146,Storage,azure-resource-828
+2026-11-17,40.39801417810295,SQL Database,azure-resource-829
+2026-11-03,176.25958098168806,Storage,azure-resource-830
+2026-11-05,257.90651061658366,Storage,azure-resource-831
+2026-11-19,89.34227324978471,Storage,azure-resource-832
+2026-11-12,332.4700868476811,SQL Database,azure-resource-833
+2026-11-29,498.89720061499827,Virtual Machines,azure-resource-834
+2026-11-27,231.35234323090748,Storage,azure-resource-835
+2026-11-07,183.8169927978042,Virtual Machines,azure-resource-836
+2026-11-28,206.34504174888866,Virtual Machines,azure-resource-837
+2026-11-09,66.42162741364857,SQL Database,azure-resource-838
+2026-11-28,442.8040646988497,SQL Database,azure-resource-839
+2026-11-06,213.26457120546246,Virtual Machines,azure-resource-840
+2026-11-29,199.76446159817223,Storage,azure-resource-841
+2026-11-26,333.24823373593244,SQL Database,azure-resource-842
+2026-11-17,226.59637625625052,Storage,azure-resource-843
+2026-11-16,327.63439971584455,Storage,azure-resource-844
+2026-11-23,40.10868216408588,Storage,azure-resource-845
+2026-11-03,408.72443842389146,Virtual Machines,azure-resource-846
+2026-11-21,470.8469369109073,Storage,azure-resource-847
+2026-11-26,327.8950392180991,Virtual Machines,azure-resource-848
+2026-11-04,477.7373051408173,Virtual Machines,azure-resource-849
+2026-11-10,84.20183404128201,Storage,azure-resource-850
+2026-11-05,243.9339328453733,Storage,azure-resource-851
+2026-11-21,304.88529963326914,Storage,azure-resource-852
+2026-11-22,295.05095723638146,Storage,azure-resource-853
+2026-11-30,206.7162717536312,Virtual Machines,azure-resource-854
+2026-11-10,175.66136058946807,Storage,azure-resource-855
+2026-11-12,72.14377104970521,Storage,azure-resource-856
+2026-11-10,201.9538007755163,Virtual Machines,azure-resource-857
+2026-11-29,89.70379940168772,SQL Database,azure-resource-858
+2026-11-13,369.83918148118704,SQL Database,azure-resource-859
+2026-11-11,112.32715839234909,Virtual Machines,azure-resource-860
+2026-11-22,38.69699958942159,SQL Database,azure-resource-861
+2026-11-16,280.6594075304448,Virtual Machines,azure-resource-862
+2026-11-08,301.6625690325068,Storage,azure-resource-863
+2026-11-08,437.2374000274477,Storage,azure-resource-864
+2026-11-27,292.7209900846641,SQL Database,azure-resource-865
+2026-11-25,179.2856183244884,Storage,azure-resource-866
+2026-11-08,403.47582194789703,SQL Database,azure-resource-867
+2026-11-13,274.7366576618363,SQL Database,azure-resource-868
+2026-11-27,48.84733946928395,Storage,azure-resource-869
+2026-11-02,287.26677455349085,Storage,azure-resource-870
+2026-11-30,454.9290872566146,SQL Database,azure-resource-871
+2026-11-30,204.19318649412807,Storage,azure-resource-872
+2026-11-12,155.19964293090203,Virtual Machines,azure-resource-873
+2026-11-10,80.30003393882983,Storage,azure-resource-874
+2026-11-12,84.20830574832509,Storage,azure-resource-875
+2026-11-11,222.05802732749126,Virtual Machines,azure-resource-876
+2026-11-15,301.8831138391495,Storage,azure-resource-877
+2026-11-16,49.50154853310486,Storage,azure-resource-878
+2026-11-17,470.3886086223312,SQL Database,azure-resource-879
+2026-11-26,380.015472548146,Storage,azure-resource-880
+2026-11-02,297.4457199589947,Storage,azure-resource-881
+2026-11-18,415.9349487601055,Virtual Machines,azure-resource-882
+2026-11-12,49.29151083793551,SQL Database,azure-resource-883
+2026-11-19,243.65105008923095,SQL Database,azure-resource-884
+2026-11-26,318.7456321622151,SQL Database,azure-resource-885
+2026-11-23,416.03992399796175,Storage,azure-resource-886
+2026-11-18,393.9000844241412,SQL Database,azure-resource-887
+2026-11-30,145.7639323595658,Virtual Machines,azure-resource-888
+2026-11-17,471.0312830840101,SQL Database,azure-resource-889
+2026-11-30,70.92946230112648,Virtual Machines,azure-resource-890
+2026-11-06,438.81547312436453,SQL Database,azure-resource-891
+2026-11-25,485.7607223062631,SQL Database,azure-resource-892
+2026-11-15,96.80522637908652,Virtual Machines,azure-resource-893
+2026-11-03,363.8123714598548,SQL Database,azure-resource-894
+2026-11-06,29.739904201219247,SQL Database,azure-resource-895
+2026-11-03,208.65718431818593,SQL Database,azure-resource-896
+2026-11-30,262.9788166068603,Storage,azure-resource-897
+2026-11-29,294.5161606957207,Virtual Machines,azure-resource-898
+2026-11-01,468.6092516417942,SQL Database,azure-resource-899
+2026-11-30,339.4028367741554,Virtual Machines,azure-resource-900
+2026-11-13,245.82619609742613,Virtual Machines,azure-resource-901
+2026-11-28,406.74076777028574,Virtual Machines,azure-resource-902
+2026-11-21,475.76108226766036,SQL Database,azure-resource-903
+2026-11-26,20.812412854322513,SQL Database,azure-resource-904
+2026-11-14,491.43542340545895,Virtual Machines,azure-resource-905
+2026-11-13,52.20474814120337,Storage,azure-resource-906
+2026-11-27,409.04952184169304,Virtual Machines,azure-resource-907
+2026-11-04,147.36402875019212,Storage,azure-resource-908
+2026-11-07,74.76803229939716,Virtual Machines,azure-resource-909
+2026-11-22,225.5292634597791,Virtual Machines,azure-resource-910
+2026-11-10,325.5387239293306,Virtual Machines,azure-resource-911
+2026-11-07,196.66640406150276,SQL Database,azure-resource-912
+2026-11-21,36.737050058522485,Storage,azure-resource-913
+2026-11-15,303.73595843277116,Storage,azure-resource-914
+2026-11-15,452.1776052942306,Virtual Machines,azure-resource-915
+2026-11-04,197.77552931415332,SQL Database,azure-resource-916
+2026-11-23,116.00306103910525,SQL Database,azure-resource-917
+2026-11-23,226.86289950707953,Storage,azure-resource-918
+2026-11-06,33.697728413902624,SQL Database,azure-resource-919
+2026-11-24,412.03891639533464,Storage,azure-resource-920
+2026-11-20,414.9069973655915,Storage,azure-resource-921
+2026-11-26,298.1202270805179,Storage,azure-resource-922
+2026-11-05,183.02041557981084,SQL Database,azure-resource-923
+2026-11-20,401.89384857843385,Storage,azure-resource-924
+2026-11-12,281.7966421462999,Storage,azure-resource-925
+2026-11-01,414.70683118950797,Virtual Machines,azure-resource-926
+2026-11-28,319.41480836568013,Storage,azure-resource-927
+2026-11-08,394.3586818742707,Storage,azure-resource-928
+2026-11-01,303.29586667670236,Virtual Machines,azure-resource-929
+2026-11-05,212.92912342567644,Virtual Machines,azure-resource-930
+2026-11-22,479.3934713638074,SQL Database,azure-resource-931
+2026-11-06,275.1457741906339,Storage,azure-resource-932
+2026-11-29,306.4938640848638,SQL Database,azure-resource-933
+2026-11-21,118.03894331322714,SQL Database,azure-resource-934
+2026-11-03,316.56888681936545,Virtual Machines,azure-resource-935
+2026-11-15,290.0877482466425,SQL Database,azure-resource-936
+2026-11-05,100.57081499404222,Storage,azure-resource-937
+2026-11-28,39.19767770304042,Virtual Machines,azure-resource-938
+2026-11-24,306.1360666602378,Storage,azure-resource-939
+2026-11-14,384.20921198165706,Storage,azure-resource-940
+2026-11-18,266.466671751784,Virtual Machines,azure-resource-941
+2026-11-16,121.11858640662639,Storage,azure-resource-942
+2026-11-06,336.5957685795871,Virtual Machines,azure-resource-943
+2026-11-25,49.2518060387051,Storage,azure-resource-944
+2026-11-24,226.49851535295775,Virtual Machines,azure-resource-945
+2026-11-14,90.04971161522589,SQL Database,azure-resource-946
+2026-11-27,100.38493501934285,Storage,azure-resource-947
+2026-11-24,109.12403508751979,Virtual Machines,azure-resource-948
+2026-11-08,199.48645795154917,Storage,azure-resource-949
+2026-11-29,35.063600753994834,Storage,azure-resource-950
+2026-11-07,204.91878605525812,Storage,azure-resource-951
+2026-11-08,260.73664908620344,Virtual Machines,azure-resource-952
+2026-11-13,246.81419963349936,SQL Database,azure-resource-953
+2026-11-06,197.56420919748987,SQL Database,azure-resource-954
+2026-11-18,421.1818379546687,SQL Database,azure-resource-955
+2026-11-02,81.21007928604702,Virtual Machines,azure-resource-956
+2026-11-08,257.7914044528733,SQL Database,azure-resource-957
+2026-11-11,40.40029430871161,Virtual Machines,azure-resource-958
+2026-11-01,44.866282650175776,Storage,azure-resource-959
+2026-11-22,291.19426634177717,Storage,azure-resource-960
+2026-11-29,287.34902819503225,SQL Database,azure-resource-961
+2026-11-06,440.2364212937839,Virtual Machines,azure-resource-962
+2026-11-16,283.3581010734359,Storage,azure-resource-963
+2026-11-27,480.2975999983766,Virtual Machines,azure-resource-964
+2026-11-20,33.86047571596559,Virtual Machines,azure-resource-965
+2026-11-12,58.023765542563126,Storage,azure-resource-966
+2026-11-11,31.592272169486883,Virtual Machines,azure-resource-967
+2026-11-29,100.78565666343461,Storage,azure-resource-968
+2026-11-27,275.2223543614223,Storage,azure-resource-969
+2026-11-29,326.33036889943975,Storage,azure-resource-970
+2026-11-10,32.33672739484771,Virtual Machines,azure-resource-971
+2026-11-03,473.52573602434364,Storage,azure-resource-972
+2026-11-13,422.6610345586867,Virtual Machines,azure-resource-973
+2026-11-27,155.34011625697562,Storage,azure-resource-974
+2026-11-03,47.8218898109693,Storage,azure-resource-975
+2026-11-15,93.24466587733806,SQL Database,azure-resource-976
+2026-11-16,72.20276273993662,SQL Database,azure-resource-977
+2026-11-29,70.40905185648396,SQL Database,azure-resource-978
+2026-11-13,264.0952274462096,Virtual Machines,azure-resource-979
+2026-11-17,130.46524682176613,Virtual Machines,azure-resource-980
+2026-11-03,185.48846109928078,Storage,azure-resource-981
+2026-11-20,494.857613358318,Storage,azure-resource-982
+2026-11-11,345.31398197341895,Storage,azure-resource-983
+2026-11-27,475.00052685303064,Storage,azure-resource-984
+2026-11-21,79.85271196622664,Virtual Machines,azure-resource-985
+2026-11-19,197.24834266795895,Storage,azure-resource-986
+2026-11-22,281.8185836083536,Storage,azure-resource-987
+2026-11-11,47.61145032548163,SQL Database,azure-resource-988
+2026-11-30,12.051847377699353,Storage,azure-resource-989
+2026-11-28,338.5128235604896,Storage,azure-resource-990
+2026-11-16,324.4915632327033,Storage,azure-resource-991
+2026-11-21,211.28651689980975,Virtual Machines,azure-resource-992
+2026-11-03,249.925597255696,SQL Database,azure-resource-993
+2026-11-22,213.5670702901239,Storage,azure-resource-994
+2026-11-06,21.762471973995538,Storage,azure-resource-995
+2026-11-14,174.33208704655658,SQL Database,azure-resource-996
+2026-11-24,96.77030514467202,Storage,azure-resource-997
+2026-11-18,58.22785265967068,Virtual Machines,azure-resource-998
+2026-11-17,478.7930126057814,Storage,azure-resource-999
