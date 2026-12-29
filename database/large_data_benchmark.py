@@ -11,11 +11,11 @@ if not DATA_FILE.exists():
 
 connection = duckdb.connect()
 
-connection.execute("""
+connection.execute(f"""
     CREATE VIEW billing_data AS
     SELECT *
-    FROM read_parquet(?)
-""", [str(DATA_FILE)])
+    FROM read_parquet('{DATA_FILE.as_posix()}')
+""")
 
 print("\nFINOPSFLOW - LARGE DATA PERFORMANCE TEST")
 
